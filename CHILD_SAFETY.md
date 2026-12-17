@@ -1,8 +1,8 @@
 # Skraanie – Child Safety Standards
 
-**App:** Skraanie (Google Play package `com.glanie.boitkalender`)
+**App:** Skraanie (Google Play package and App Store bundle ID `com.glanie.boitkalender`)
 **Developer:** Glanie (Glenn Van der Straeten), Belgium
-**Last updated: 16 October 2026**
+**Last updated: 16 December 2026**
 
 ## Our standards against child sexual abuse and exploitation (CSAE)
 
