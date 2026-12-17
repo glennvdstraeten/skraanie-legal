@@ -37,7 +37,7 @@ Please note that event titles and descriptions are free text. If you mention oth
 If you use "Report a concern", "Report this event" or "Report" next to a group member, your email app opens a pre-filled message to us. When you send it, we receive your email address, your username, the content of your message, and the identifiers of the event, group or user you are reporting.
 
 ### 2.4 What we do not collect
-We do not collect your phone number, contacts, location, photos or payment data. We do not use analytics, advertising, or tracking tools, and we do not use cookies.
+We do not collect your phone number, contacts, location, photos or payment data. We do not use analytics, advertising, or tracking tools, and we do not use cookies. Our email provider Brevo counts in its delivery statistics whether emails are opened; we have set this to anonymous, so an open is never linked to you.
 
 ## 3. Why we process your data and on what legal basis
 
