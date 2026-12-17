@@ -1,6 +1,6 @@
 # Skraanie – Terms of Service
 
-**Last updated: 16 October 2026**
+**Last updated: 16 December 2026**
 
 ## 1. About these terms
 
@@ -22,9 +22,10 @@ You must be **18 years or older** to use Skraanie. By creating an account, you c
 
 ## 3. Your account
 
-- Provide a valid email address that you have access to.
+- Provide a valid email address that you have access to. We use it to send you a code if you forget your password.
 - Keep your password secret. You are responsible for activity on your account.
 - An account is for one person. Do not share it or create accounts for others.
+- Choose a username that does not pretend to be someone else and does not break the rules in section 7. You can change your username **once**. Your previous username stays reserved for your account, so nobody else can take it.
 - Tell us at skraanie@outlook.com if you think someone else has access to your account.
 
 ## 4. The service is free
@@ -35,9 +36,6 @@ Skraanie is free to use. We do not charge any fees, and there are no in-app purc
 
 - Anyone with a group's invite code can join that group. Only share invite codes with people you want in your group.
 - Members of a group can see the events in that group, who created them, and who is attending.
-- The creator of a group can remove members from the group. A removed member can no longer join that group, not even with the invite code.
-- The creator of a group can delete any event in that group, also events created by other members.
-- You can leave a group at any time.
 - If the creator of a group deletes their account, the group and all events in it are deleted for all members.
 
 ## 6. Your content
